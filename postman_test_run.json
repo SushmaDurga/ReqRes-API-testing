@@ -1,0 +1,281 @@
+{
+	"id": "39d54c7d-c24d-4009-bdfb-853dad47da7d",
+	"name": "API",
+	"timestamp": "2025-07-31T15:44:02.260Z",
+	"collection_id": "44712426-606a816b-b270-43be-877a-1bbf4e3ad6b3",
+	"folder_id": 0,
+	"environment_id": "44712426-8ad62f08-fe50-41bb-ae08-d4f191b2aa4e",
+	"totalPass": 17,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2025-07-31T15:43:53.735Z",
+	"totalFail": 1,
+	"results": [
+		{
+			"id": "07b4bd34-6732-4977-943f-14134f6205f2",
+			"name": "List Users",
+			"url": "https://reqres.in/api/users?page=1",
+			"time": 62,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Contains user data array": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 2,
+					"fail": 0
+				},
+				"Contains user data array": {
+					"pass": 2,
+					"fail": 0
+				}
+			},
+			"times": [
+				197,
+				62
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Contains user data array": true
+				},
+				{
+					"Status code is 200": true,
+					"Contains user data array": true
+				}
+			]
+		},
+		{
+			"id": "a5187e63-03ba-4beb-ae0b-5292b2fe7b96",
+			"name": "Get Valid User",
+			"url": "https://reqres.in/api/users/1",
+			"time": 70,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Valid user details": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 2,
+					"fail": 0
+				},
+				"Valid user details": {
+					"pass": 2,
+					"fail": 0
+				}
+			},
+			"times": [
+				60,
+				70
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Valid user details": true
+				},
+				{
+					"Status code is 200": true,
+					"Valid user details": true
+				}
+			]
+		},
+		{
+			"id": "18abbcae-830f-47b3-8ecc-e9800fdba43a",
+			"name": "Create User",
+			"url": "https://reqres.in/api/users",
+			"time": 304,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Created (201)": true
+			},
+			"testPassFailCounts": {
+				"Created (201)": {
+					"pass": 2,
+					"fail": 0
+				}
+			},
+			"times": [
+				538,
+				304
+			],
+			"allTests": [
+				{
+					"Created (201)": true
+				},
+				{
+					"Created (201)": true
+				}
+			]
+		},
+		{
+			"id": "0db56c71-1830-4d32-8f3d-cf28874f331c",
+			"name": "Update User",
+			"url": "https://reqres.in/api/users/235",
+			"time": 676,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 2,
+					"fail": 0
+				}
+			},
+			"times": [
+				687,
+				676
+			],
+			"allTests": [
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				}
+			]
+		},
+		{
+			"id": "58bb20cd-ebf7-4337-b447-171e96e83bdb",
+			"name": "Delete User",
+			"url": "https://reqres.in/api/users/55",
+			"time": 304,
+			"responseCode": {
+				"code": 204,
+				"name": "No Content"
+			},
+			"tests": {
+				"Deleted (204)": true
+			},
+			"testPassFailCounts": {
+				"Deleted (204)": {
+					"pass": 2,
+					"fail": 0
+				}
+			},
+			"times": [
+				301,
+				304
+			],
+			"allTests": [
+				{
+					"Deleted (204)": true
+				},
+				{
+					"Deleted (204)": true
+				}
+			]
+		},
+		{
+			"id": "d97eaa9a-af87-463a-bbc1-93410808b4b7",
+			"name": "Register",
+			"url": "https://reqres.in/api/register",
+			"time": 311,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Registered (200)": true
+			},
+			"testPassFailCounts": {
+				"Registered (200)": {
+					"pass": 2,
+					"fail": 0
+				}
+			},
+			"times": [
+				299,
+				311
+			],
+			"allTests": [
+				{
+					"Registered (200)": true
+				},
+				{
+					"Registered (200)": true
+				}
+			]
+		},
+		{
+			"id": "496167ee-0fbb-4e83-b0ad-bec40744e751",
+			"name": "Login",
+			"url": "https://reqres.in/api/login",
+			"time": 302,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"Login successful": false
+			},
+			"testPassFailCounts": {
+				"Login successful": {
+					"pass": 1,
+					"fail": 1
+				}
+			},
+			"times": [
+				303,
+				302
+			],
+			"allTests": [
+				{
+					"Login successful": true
+				},
+				{
+					"Login successful": false
+				}
+			]
+		}
+	],
+	"count": 2,
+	"totalTime": 4414,
+	"collection": {
+		"requests": [
+			{
+				"id": "07b4bd34-6732-4977-943f-14134f6205f2",
+				"method": "GET"
+			},
+			{
+				"id": "a5187e63-03ba-4beb-ae0b-5292b2fe7b96",
+				"method": "GET"
+			},
+			{
+				"id": "18abbcae-830f-47b3-8ecc-e9800fdba43a",
+				"method": "POST"
+			},
+			{
+				"id": "0db56c71-1830-4d32-8f3d-cf28874f331c",
+				"method": "PUT"
+			},
+			{
+				"id": "58bb20cd-ebf7-4337-b447-171e96e83bdb",
+				"method": "DELETE"
+			},
+			{
+				"id": "d97eaa9a-af87-463a-bbc1-93410808b4b7",
+				"method": "POST"
+			},
+			{
+				"id": "496167ee-0fbb-4e83-b0ad-bec40744e751",
+				"method": "POST"
+			}
+		]
+	}
+}
